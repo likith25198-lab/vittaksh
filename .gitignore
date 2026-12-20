@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+*/node_modules/
+
+# Build outputs
+dist/
+*/dist/
+*.tsbuildinfo
+
+# Environment & secrets
+.env
+server/.env
+.env.local
+
+# Local persisted session data
+server/data/
+
+# Private user media (never commit copyrighted audio)
+*.mp3
+*.wav
+*.m4a
+*.ogg
+*.flac
+private-audio/
+client/public/private-audio/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
